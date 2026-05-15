@@ -1,0 +1,48 @@
+
+> @lifequest/api@1.0.0 dev
+> tsx watch src/server.ts
+
+
+  ╔════════════════════════════════════╗
+  ║  ⚔️  LifeQuest API  •  v2.0.0      ║
+  ║  🏰 http://localhost:3001/api/v1   ║
+  ╚════════════════════════════════════╝
+
+⏰ Scheduler inicializado con 6 cron jobs activos
+[0mPOST /api/v1/auth/refresh [32m200[0m 1167.662 ms - 861[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 1689.363 ms - 861[0m
+[0mGET /api/v1/agenda/upcoming [32m200[0m 610.703 ms - 13[0m
+[0mGET /api/v1/seasons/active [36m304[0m 928.654 ms - -[0m
+[0mGET /api/v1/dashboard [32m200[0m 1242.284 ms - 3077[0m
+[0mGET /api/v1/agenda/upcoming [36m304[0m 1016.382 ms - -[0m
+[0mGET /api/v1/life/score [32m200[0m 1621.368 ms - 122[0m
+[0mGET /api/v1/seasons/active [36m304[0m 1002.149 ms - -[0m
+[0mGET /api/v1/dashboard [36m304[0m 757.889 ms - -[0m
+[0mGET /api/v1/habits [32m200[0m 1994.125 ms - 13[0m
+[0mGET /api/v1/life/score [36m304[0m 674.321 ms - -[0m
+[0mGET /api/v1/habits [36m304[0m 755.745 ms - -[0m
+Llamando a AI con memoria... { memorias: 0, insights: 0 }
+AI respondio con memoria correctamente
+[0mPOST /api/v1/sage/chat [32m200[0m 4585.990 ms - 716[0m
+Llamando a AI con memoria... { memorias: 2, insights: 0 }
+AI respondio con memoria correctamente
+[0mPOST /api/v1/sage/chat [32m200[0m 4972.085 ms - 947[0m
+Llamando a la IA...
+AI respondio: ¡Joven aventurero! Veo que tus finanzas este mes reflejan un camino aún por reco
+[0mPOST /api/v1/sage/analyze-finances [32m200[0m 4305.934 ms - 1281[0m
+Llamando a AI con memoria... { memorias: 4, insights: 0 }
+AI respondio con memoria correctamente
+[0mPOST /api/v1/sage/chat [32m200[0m 4703.460 ms - 691[0m
+[0mGET /api/v1/meals?date=2026-05-15 [32m200[0m 486.054 ms - 12[0m
+[0mGET /api/v1/meals?date=2026-05-15 [36m304[0m 384.068 ms - -[0m
+[0mPOST /api/v1/nutrition/ai-parse [32m200[0m 1727.337 ms - 103[0m
+[0mGET /api/v1/relationships/dashboard [32m200[0m 469.495 ms - 292[0m
+[0mGET /api/v1/relationships/dashboard [36m304[0m 383.996 ms - -[0m
+[0mGET /api/v1/agenda/upcoming [36m304[0m 493.007 ms - -[0m
+[0mGET /api/v1/dashboard [36m304[0m 497.810 ms - -[0m
+[0mGET /api/v1/seasons/active [36m304[0m 704.321 ms - -[0m
+[0mGET /api/v1/life/score [36m304[0m 875.432 ms - -[0m
+[0mGET /api/v1/agenda/upcoming [36m304[0m 383.627 ms - -[0m
+[0mGET /api/v1/dashboard [36m304[0m 741.848 ms - -[0m
+[0mGET /api/v1/seasons/active [36m304[0m 909.322 ms - -[0m
+[0mGET /api/v1/life/score [36m304[0m 764.563 ms - -[0m

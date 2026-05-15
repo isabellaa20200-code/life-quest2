@@ -1,0 +1,13 @@
+﻿src/controllers/agenda.controller.ts(5,43): error TS2339: Property 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+src/controllers/agenda.controller.ts(10,44): error TS2339: Property 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+src/controllers/agenda.controller.ts(15,40): error TS2339: Property 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+src/controllers/agenda.controller.ts(21,43): error TS2339: Property 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+src/controllers/agenda.controller.ts(26,43): error TS2339: Property 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+src/controllers/agenda.controller.ts(31,29): error TS2339: Property 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+src/services/agenda.service.ts(21,17): error TS2339: Property 'agendaEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/services/agenda.service.ts(28,17): error TS2339: Property 'agendaEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/services/agenda.service.ts(36,17): error TS2339: Property 'agendaEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/services/agenda.service.ts(53,17): error TS2339: Property 'agendaEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/services/agenda.service.ts(82,17): error TS2339: Property 'agendaEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/services/agenda.service.ts(86,17): error TS2339: Property 'agendaEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/services/user.service.ts(118,31): error TS2353: Object literal may only specify known properties, and 'gymPlaylistUrl' does not exist in type 'UserSelect<DefaultArgs>'.
